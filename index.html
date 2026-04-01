@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receitas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div>
+        <h1>Receitas da Dona Benta</h1>
+        <button onclick="abrirModal()">+ Nova Receita</button>
+      </div>
+    </header>
+
+    <main></main>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <h2>Nova Receita</h2>
+
+        <input id="nome" placeholder="Nome da receita" />
+        <input id="tipo" placeholder="Tipo" />
+
+        <textarea id="ingredientes" placeholder="Ingredientes"></textarea>
+        <textarea id="modoFazer" placeholder="Modo de preparo"></textarea>
+
+        <input id="img" placeholder="URL da imagem" />
+        <input id="custoAproximado" type="number" placeholder="Custo (R$)" />
+
+        <div class="modal-buttons">
+          <button onclick="salvarReceita()">Salvar</button>
+          <button onclick="fecharModal()">Cancelar</button>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <h2>by ®mariaeduardaurbano</h2>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
